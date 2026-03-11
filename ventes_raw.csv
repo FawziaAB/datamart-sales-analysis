@@ -1,0 +1,8 @@
+date;produit;client;quantite;prix
+2024-01-01;Laptop;Alice;1;1200.0
+2024-01-01;Souris;Alice;2;25.0
+2024-01-02;Laptop;Bob;1;1200.0
+2024-01-02;Clavier;Bob;3;50.0
+2024-01-02;Clavier;Bob;3;50.0
+2024-01-03;;Charlie;1;10.0
+2024-01-04;Écran;;1;300.0
